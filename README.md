@@ -119,6 +119,12 @@ Edit the dataset roots in each script before running. The Python evaluation file
 
 
 
+## Third-party contributions
+
+- **[instructSAM.cpp](https://github.com/smellslikeml/instructSAM.cpp)** — native C++/ggml port for CPU-only inference. Docker one-liner runs end-to-end in ~1.7 min on a 12-core laptop; converts InstructSAM-2B weights to GGUF at build time (no republishing). See the repo for build + Docker instructions.
+
+
+
 ## Citation
 
 If you find this project useful, please cite using this BibTeX:
